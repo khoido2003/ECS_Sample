@@ -1,0 +1,18 @@
+﻿<Solution>
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Unity.MegacityMetro.Utils.csproj" />
+  <Project Path="Unity.MegacityMetro.Components.csproj" />
+  <Project Path="Unity.MegacityMetro.Utils.Graphics.csproj" />
+  <Project Path="Unity.MegacityMetro.Gameplay.Mix.csproj" />
+  <Project Path="Unity.MegacityMetro.Gameplay.Client.csproj" />
+  <Project Path="Unity.MegacityMetro.Authoring.csproj" />
+  <Project Path="Unity.MegacityMetro.Gameplay.Server.csproj" />
+  <Project Path="ShaderGlobals.Runtime.csproj" />
+  <Project Path="Unity.Netcode.Extensions.csproj" />
+  <Project Path="ShaderGlobals.Editor.csproj" />
+  <Project Path="Unity.UgsTutorials.csproj" />
+  <Project Path="Unity.MegacityMetro.Common.csproj" />
+  <Project Path="Unity.Services.UGS.Authentication.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="Unity.Services.UGS.Client.csproj" />
+</Solution>
